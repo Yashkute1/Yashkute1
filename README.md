@@ -60,6 +60,15 @@ For client work and practice I use Burp Suite, Metasploit, Wireshark and Hashcat
 **Tools and libraries**<br>
 <img src="assets/stack-tools.svg" alt="Tools and libraries: Fastify, Kysely, Zod, TanStack Query, Playwright, Scrapling, Tesseract OCR, Caddy, systemd, eBPF/XDP, nftables, WireGuard, Carbon and Oxide plugins, ESC/POS receipt printers">
 
+**Data, testing and mobile**<br>
+<img src="assets/stack-data.svg" alt="Data, testing and mobile: NumPy, SciPy, pytest, Android">
+
+**Hosting and services**<br>
+<img src="assets/stack-services.svg" alt="Hosting and services: Hostinger, Cloudflare Pages, Cloudflare Workers, Notion, Discord, Steam, Google Analytics, Google Search Console">
+
+**Hardware and security tools**<br>
+<img src="assets/stack-security.svg" alt="Hardware and security tools: ESP32, PlatformIO, Burp Suite, Metasploit, Wireshark, Hashcat">
+
 ### Activity
 
 <picture>
