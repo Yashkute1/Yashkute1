@@ -58,7 +58,7 @@ For client work and practice I use Burp Suite, Metasploit, Wireshark and Hashcat
 <img src="https://skillicons.dev/icons?i=linux,ubuntu,aws,gcp,cloudflare,githubactions,git&theme=dark" alt="Linux, Ubuntu, AWS, Google Cloud, Cloudflare, GitHub Actions, Git">
 
 **Tools and libraries**<br>
-<img src="assets/stack-tools.svg" alt="Tools and libraries: Fastify, Kysely, Zod, TanStack Query, Playwright, Scrapling, Tesseract OCR, Caddy, systemd, eBPF/XDP, nftables, WireGuard, Carbon and Oxide plugins, ESC/POS receipt printers" width="100%">
+<img src="assets/stack-tools.svg" alt="Tools and libraries: Fastify, Kysely, Zod, TanStack Query, Playwright, Scrapling, Tesseract OCR, Caddy, systemd, eBPF/XDP, nftables, WireGuard, Carbon and Oxide plugins, ESC/POS receipt printers">
 
 ### Activity
 
